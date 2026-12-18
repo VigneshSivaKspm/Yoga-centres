@@ -1,0 +1,47 @@
+@keyframes leoRevealFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes leoCircleReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.leo-hero-reveal {
+  animation: leoRevealFade 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.leo-hero-circle-reveal {
+  animation: leoCircleReveal 1.05s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .leo-hero-reveal,
+  .leo-hero-circle-reveal,
+  .circular-portal img {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

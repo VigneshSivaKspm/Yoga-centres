@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img" aria-label="Conceptual fine-line illustration of Supta Baddha Konasana — Reclining Bound Angle Pose">
+  <rect width="240" height="200" rx="12" fill="#FAF8F2"/>
+  <circle cx="120" cy="96" r="68" stroke="#E0DACF" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="172" cy="48" r="14" fill="#E3AE5D" fill-opacity="0.22"/>
+  <line x1="36" y1="166" x2="204" y2="166" stroke="#B7654D" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#292B48" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="64" cy="154" r="8"/>
+    <line x1="74" y1="158" x2="132" y2="158"/>
+    <path d="M132 158 L156 142 L180 158"/>
+    <path d="M84 158 L98 146"/>
+  
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img" aria-label="Conceptual fine-line illustration of Vajrasana — Thunderbolt Pose">
+  <rect width="240" height="200" rx="12" fill="#FAF8F2"/>
+  <circle cx="120" cy="96" r="68" stroke="#E0DACF" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="172" cy="48" r="14" fill="#E3AE5D" fill-opacity="0.22"/>
+  <line x1="36" y1="166" x2="204" y2="166" stroke="#B7654D" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#292B48" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="110" cy="76" r="8"/>
+    <line x1="110" y1="84" x2="110" y2="138"/>
+    <line x1="110" y1="98" x2="128" y2="136"/>
+    <path d="M110 138 L146 142 L100 164"/>
+  
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "./styles/globals.css";
+@import "./styles/yoga-editorial.css";
+@import "./styles/circular-compositions.css";
+@import "./styles/bilingual-typography.css";
+@import "./styles/animations.css";
+@import "./styles/developer-credit.css";

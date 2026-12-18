@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img" aria-label="Conceptual fine-line illustration of Marjaryasana — Cat Pose">
+  <rect width="240" height="200" rx="12" fill="#FAF8F2"/>
+  <circle cx="120" cy="96" r="68" stroke="#E0DACF" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="172" cy="48" r="14" fill="#E3AE5D" fill-opacity="0.22"/>
+  <line x1="36" y1="166" x2="204" y2="166" stroke="#B7654D" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#292B48" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="164" cy="120" r="8"/>
+    <path d="M84 114 Q122 86 156 112"/>
+    <line x1="84" y1="114" x2="84" y2="165"/>
+    <line x1="154" y1="112" x2="154" y2="165"/>
+    <line x1="84" y1="165" x2="66" y2="165"/>
+  
+  </g>
+</svg>

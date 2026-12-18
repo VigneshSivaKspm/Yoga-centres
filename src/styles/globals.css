@@ -1,0 +1,148 @@
+:root {
+  /* LEO Yoga Core Palette */
+  --leo-midnight-indigo: #292B48;
+  --leo-deep-indigo: #1C2037;
+  --leo-evening-indigo: #393D5D;
+
+  --leo-terracotta: #B7654D;
+  --leo-deep-terracotta: #91452F;
+  --leo-soft-terracotta: #D69A85;
+  --leo-pale-terracotta: #F3E0D8;
+
+  --leo-cotton-white: #FAF8F2;
+  --leo-pure-white: #FFFFFF;
+  --leo-sandstone: #E4D9C7;
+  --leo-warm-linen: #F0E9DB;
+
+  --leo-sunrise-amber: #E3AE5D;
+  --leo-deep-ochre: #8E622A;
+
+  --leo-muted-lavender: #AAA6C5;
+  --leo-pale-lavender: #EEECF6;
+  --leo-deep-lavender: #605B83;
+  --leo-dusty-rose: #D5B0AE;
+
+  --leo-soft-sky-blue: #DCE8EF;
+  --leo-deep-sky-blue: #45687D;
+
+  --leo-natural-olive: #838C70;
+  --leo-pale-olive: #E8ECDF;
+
+  --leo-charcoal-ink: #303039;
+  --leo-muted-stone: #6C6973;
+
+  --leo-border-light: #E0DACF;
+  --leo-border-dark: #4D506D;
+
+  /* Typography */
+  --font-display: 'Gilda Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-editorial: 'Lora', Georgia, serif;
+  --font-tamil-sans: 'Noto Sans Tamil', 'DM Sans', sans-serif;
+  --font-tamil-serif: 'Noto Serif Tamil', 'Lora', serif;
+
+  /* Layout & Radii */
+  --max-page-width: 1920px;
+  --container-width: 1360px;
+  --radius-pill: 40px;
+  --radius-panel: 12px;
+  --radius-dialog: 16px;
+  --radius-control: 8px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 108px;
+  font-family: var(--font-body);
+  background-color: var(--leo-cotton-white);
+  color: var(--leo-charcoal-ink);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--leo-cotton-white);
+  color: var(--leo-charcoal-ink);
+  font-family: var(--font-body);
+  font-size: clamp(0.9375rem, 1.05vw, 1.0625rem);
+  line-height: 1.7;
+  overflow-x: clip;
+}
+
+/* Skip link */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  background: var(--leo-midnight-indigo);
+  color: var(--leo-cotton-white);
+  padding: 12px 20px;
+  font-weight: 600;
+  border-radius: 0 0 8px 0;
+  text-decoration: none;
+}
+
+.skip-to-content:focus {
+  left: 12px;
+  top: 12px;
+  outline: 2px solid var(--leo-sunrise-amber);
+  outline-offset: 2px;
+}
+
+/* Accessible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--leo-deep-terracotta);
+  outline-offset: 3px;
+}
+
+/* Container & Section rhythm */
+.leo-container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+@media (min-width: 640px) {
+  .leo-container {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .leo-container {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .leo-container {
+    padding-left: 64px;
+    padding-right: 64px;
+  }
+}
+
+.leo-section {
+  padding-top: 68px;
+  padding-bottom: 68px;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .leo-section {
+    padding-top: 92px;
+    padding-bottom: 92px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .leo-section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}

@@ -1,0 +1,11 @@
+.tamil-sans {
+  font-family: var(--font-tamil-sans);
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+}
+
+.tamil-serif {
+  font-family: var(--font-tamil-serif);
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+}

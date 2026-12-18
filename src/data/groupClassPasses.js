@@ -1,0 +1,32 @@
+export const GROUP_CLASS_PASSES = [
+  {
+    id: 'pass-4',
+    title: 'Four-Class Exploration',
+    price: 799,
+    currency: 'INR',
+    classCount: 4,
+    description: 'Four illustrative standard class attendances.',
+    imageKey: 'props-mats-rolled',
+    disclaimer: 'Fictional pass concept only; does not generate digital tickets or reservations.',
+  },
+  {
+    id: 'pass-8',
+    title: 'Eight-Class Practice',
+    price: 1399,
+    currency: 'INR',
+    classCount: 8,
+    description: 'Eight illustrative standard class attendances.',
+    imageKey: 'hatha-foundations',
+    disclaimer: 'Fictional pass concept only; does not generate digital tickets or reservations.',
+  },
+  {
+    id: 'pass-12',
+    title: 'Twelve-Class Circle',
+    price: 1899,
+    currency: 'INR',
+    classCount: 12,
+    description: 'Twelve illustrative standard class attendances.',
+    imageKey: 'group-class',
+    disclaimer: 'Fictional pass concept only; does not generate digital tickets or reservations.',
+  },
+];

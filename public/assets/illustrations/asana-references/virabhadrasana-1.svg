@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none" role="img" aria-label="Conceptual fine-line illustration of Virabhadrasana I — Warrior I">
+  <rect width="240" height="200" rx="12" fill="#FAF8F2"/>
+  <circle cx="120" cy="96" r="68" stroke="#E0DACF" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="172" cy="48" r="14" fill="#E3AE5D" fill-opacity="0.22"/>
+  <line x1="36" y1="166" x2="204" y2="166" stroke="#B7654D" stroke-width="2" stroke-linecap="round"/>
+  <g stroke="#292B48" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="124" cy="54" r="8"/>
+    <line x1="124" y1="62" x2="124" y2="112"/>
+    <line x1="116" y1="70" x2="116" y2="34"/>
+    <line x1="132" y1="70" x2="132" y2="34"/>
+    <path d="M124 112 L154 128 L154 165"/>
+    <path d="M124 112 L84 165"/>
+  
+  </g>
+</svg>
